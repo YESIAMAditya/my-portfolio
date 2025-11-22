@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aditya Rajput — Portfolio</title>
+  <meta name="description" content="Aditya Rajput — Frontend Developer (Tailwind, HTML, JS). Modern glass portfolio." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: { colors: { primary: '#7c3aed', accent: '#a78bfa' } } }
+    }
+  </script>
+  <style>
+    .glass { background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); backdrop-filter: blur(8px); }
+    .fade-up { transform: translateY(14px); opacity: 0; transition: all .6s ease; }
+    .fade-up.in { transform: translateY(0); opacity: 1; }
+  </style>
+</head>
+<body class="antialiased bg-gradient-to-br from-slate-50 via-slate-100 to-indigo-50 dark:from-slate-900 dark:via-slate-950 dark:to-slate-900 text-slate-900 dark:text-slate-100">
+
+  <!-- NAV -->
+  <header class="fixed w-full z-40 top-0 left-0">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between bg-white/40 dark:bg-slate-900/40 backdrop-blur border-b border-slate-200 dark:border-slate-800 rounded-b-2xl">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white font-bold">AR</div>
+        <div>
+          <div class="text-lg font-semibold">Aditya Rajput</div>
+          <div class="text-xs text-slate-500 dark:text-slate-400">Frontend Developer</div>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#home" class="hover:text-primary">Home</a>
+        <a href="#about" class="hover:text-primary">About</a>
+        <a href="#projects" class="hover:text-primary">Projects</a>
+        <a href="#skills" class="hover:text-primary">Skills</a>
+        <a href="#contact" class="hover:text-primary">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button id="darkToggle" class="p-2 rounded-md hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Toggle dark">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1M12 20v1M4.2 4.2l.7.7M18.1 18.1l.7.7M1 12h1M22 12h1M4.2 19.8l.7-.7M18.1 5.9l.7-.7M12 7a5 5 0 100 10 5 5 0 000-10z"/></svg>
+        </button>
+        <a href="#contact" class="hidden sm:inline-flex items-center px-4 py-2 bg-primary text-white rounded-lg text-sm">Hire me</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28">
+    <!-- HERO -->
+    <section id="home" class="py-20">
+      <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7">
+          <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Hi, I’m Aditya — I build modern, high-converting websites.</h1>
+          <p class="mt-4 text-slate-600 dark:text-slate-300 max-w-2xl">I create clean, responsive frontends using Tailwind CSS, HTML and JavaScript. I love pixel-perfect UI, smooth interactions and fast delivery — perfect for startups and businesses selling online.</p>
+          <div class="mt-6 flex items-center gap-4">
+            <a href="#projects" class="px-5 py-3 bg-primary text-white rounded-lg shadow hover:opacity-95">See my work</a>
+            <a href="#contact" class="px-4 py-3 border rounded-lg">Contact</a>
+          </div>
+
+          <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+            <div>
+              <div class="text-2xl font-bold">5+</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400">Projects</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold">5</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400">Avg rating</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold">24h</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400">Response time</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold">85%</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400">Conversion uplift</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="glass rounded-2xl p-6 shadow-xl">
+            <!-- developer avatar B -->
+            <div class="flex items-center gap-4">
+              <div class="w-20 h-20 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white text-xl font-bold">AR</div>
+              <div>
+                <div class="font-semibold text-lg">Aditya Rajput</div>
+                <div class="text-sm text-slate-500 dark:text-slate-300">Frontend Developer • Delhi, India</div>
+                <a href="mailto:yesiamadityarput@gmail.com" class="mt-2 inline-block text-sm text-primary">yesiamadityarput@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="mt-6 grid grid-cols-2 gap-3">
+              <div class="p-3 bg-white/60 dark:bg-slate-800/50 border rounded-lg text-sm">Tailwind CSS</div>
+              <div class="p-3 bg-white/60 dark:bg-slate-800/50 border rounded-lg text-sm">HTML & CSS</div>
+              <div class="p-3 bg-white/60 dark:bg-slate-800/50 border rounded-lg text-sm">JavaScript</div>
+              <div class="p-3 bg-white/60 dark:bg-slate-800/50 border rounded-lg text-sm">Webflow</div>
+            </div>
+
+            <div class="mt-6 text-sm text-slate-600 dark:text-slate-300">I build landing pages, small business sites, and frontend components optimized for speed & conversions. Available for freelance and full-time projects.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7">
+            <h2 class="text-3xl font-bold">About me</h2>
+            <p class="mt-4 text-slate-600 dark:text-slate-300">I’m a frontend developer focused on building modern, responsive websites with attention to detail. I enjoy transforming designs into fast, accessible and maintainable code. I love working with startups and small businesses to ship high-quality web experiences.</p>
+
+            <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-6 glass border rounded-2xl shadow-sm">
+                <h3 class="font-semibold">My Process</h3>
+                <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Discovery → Design → Build → Deliver. I keep clients in loop with frequent updates and fast turnarounds.</p>
+              </div>
+              <div class="p-6 glass border rounded-2xl shadow-sm">
+                <h3 class="font-semibold">Why hire me</h3>
+                <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Clean code, fast delivery, and close communication. I provide documentation and easy handover for each project.</p>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-5">
+            <div class="p-6 glass border rounded-2xl shadow-sm">
+              <h3 class="font-semibold">Experience</h3>
+              <ul class="mt-3 text-sm text-slate-600 dark:text-slate-300 space-y-2">
+                <li>Freelance frontend projects — 120+ projects</li>
+                <li>Landing pages & Webflow sites for startups</li>
+                <li>Speed & SEO optimizations for small businesses</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-16 bg-slate-50 dark:bg-slate-900">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex items-center justify-between">
+          <h2 class="text-3xl font-bold">Selected Projects</h2>
+          <a href="#contact" class="text-sm text-primary">Work with me →</a>
+        </div>
+        <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Project Card -->
+          <article class="p-5 glass border rounded-2xl shadow-sm hover:shadow-md transition transform hover:-translate-y-1 fade-up">
+            <div class="h-40 rounded-lg overflow-hidden bg-gradient-to-br from-purple-600 to-indigo-500 flex items-center justify-center text-white">Project A</div>
+            <h3 class="mt-4 font-semibold">SaaS Landing Page</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Modern landing built with Tailwind — hero, pricing, testimonials and contact integration.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <div class="text-xs text-slate-500">HTML / Tailwind / JS</div>
+              <a class="text-sm text-primary" href="#">Live →</a>
+            </div>
+          </article>
+
+          <article class="p-5 glass border rounded-2xl shadow-sm hover:shadow-md transition transform hover:-translate-y-1 fade-up">
+            <div class="h-40 rounded-lg overflow-hidden bg-gradient-to-br from-emerald-400 to-teal-500 flex items-center justify-center text-white">Project B</div>
+            <h3 class="mt-4 font-semibold">Agency Portfolio</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Clean portfolio site for a creative agency with CMS-ready blog and case studies.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <div class="text-xs text-slate-500">Webflow / Tailwind</div>
+              <a class="text-sm text-primary" href="#">Live →</a>
+            </div>
+          </article>
+
+          <article class="p-5 glass border rounded-2xl shadow-sm hover:shadow-md transition transform hover:-translate-y-1 fade-up">
+            <div class="h-40 rounded-lg overflow-hidden bg-gradient-to-br from-pink-500 to-rose-500 flex items-center justify-center text-white">Project C</div>
+            <h3 class="mt-4 font-semibold">E‑commerce Product Page</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">High-converting product page with gallery, reviews and add-to-cart UI (static demo).</p>
+            <div class="mt-4 flex items-center justify-between">
+              <div class="text-xs text-slate-500">HTML / JS / Tailwind</div>
+              <a class="text-sm text-primary" href="#">Live →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold">Skills</h2>
+        <p class="mt-2 text-slate-600 dark:text-slate-300">Tools & technologies I use for fast, production-ready frontends.</p>
+        <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+          <div class="p-4 glass border rounded-lg text-center">HTML</div>
+          <div class="p-4 glass border rounded-lg text-center">CSS / Tailwind</div>
+          <div class="p-4 glass border rounded-lg text-center">JavaScript</div>
+          <div class="p-4 glass border rounded-lg text-center">Webflow</div>
+          <div class="p-4 glass border rounded-lg text-center">Git & GitHub</div>
+          <div class="p-4 glass border rounded-lg text-center">Responsive Design</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="py-12 bg-gradient-to-br from-white to-indigo-50 dark:from-slate-900 dark:to-slate-900">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h3 class="text-2xl font-semibold">Clients say</h3>
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <blockquote class="p-6 glass border rounded-lg">“Fast, reliable and beautiful work.”<div class="mt-3 text-sm text-slate-500">— A. Khan</div></blockquote>
+          <blockquote class="p-6 glass border rounded-lg">“Excellent communication and delivery on time.”<div class="mt-3 text-sm text-slate-500">— R. Mehta</div></blockquote>
+          <blockquote class="p-6 glass border rounded-lg">“Our conversions increased after the redesign.”<div class="mt-3 text-sm text-slate-500">— S. Roy</div></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-16">
+      <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-3xl font-bold">Get in touch</h2>
+        <p class="mt-2 text-slate-600 dark:text-slate-300">Share your project details — I usually reply within 24 hours.</p>
+
+        <div class="mt-6 grid lg:grid-cols-2 gap-6">
+          <form id="contactForm" action="send.php" method="POST" class="space-y-4">
+            <input name="name" required placeholder="Your name" class="w-full p-3 border rounded-md bg-white dark:bg-slate-900" />
+            <input name="email" required type="email" placeholder="Email address" class="w-full p-3 border rounded-md bg-white dark:bg-slate-900" />
+            <input name="company" placeholder="Company (optional)" class="w-full p-3 border rounded-md bg-white dark:bg-slate-900" />
+            <textarea name="message" required rows="5" placeholder="Brief description" class="w-full p-3 border rounded-md bg-white dark:bg-slate-900"></textarea>
+            <div class="flex items-center gap-4">
+              <button type="submit" class="px-6 py-3 bg-primary text-white rounded-md">Send message</button>
+              <div id="formMsg" class="text-sm text-emerald-600 hidden">Message sent — thanks!</div>
+            </div>
+          </form>
+
+          <div class="p-6 glass border rounded-2xl">
+            <h3 class="font-semibold">Contact</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">Email:</p>
+            <a href="mailto:yesiamadityarput@gmail.com" class="text-primary">yesiamadityarput@gmail.com</a>
+            <p class="mt-4 text-sm text-slate-600 dark:text-slate-300">Location:</p>
+            <div class="text-sm">Delhi, India</div>
+            <div class="mt-6 text-xs text-slate-400">Available for freelance and remote work.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-8 mt-12 bg-white/30 dark:bg-slate-900/30">
+      <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white">AR</div>
+          <div>
+            <div class="font-semibold">Aditya Rajput</div>
+            <div class="text-sm text-slate-500 dark:text-slate-400">Frontend Developer</div>
+          </div>
+        </div>
+        <div class="text-sm text-slate-500">© <span id="year"></span> Aditya Rajput. All rights reserved.</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Dark toggle
+    const darkToggle = document.getElementById('darkToggle');
+    if(localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)){
+      document.documentElement.classList.add('dark');
+    }
+    darkToggle.addEventListener('click', ()=>{
+      document.documentElement.classList.toggle('dark');
+      localStorage.theme = document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+    });
+
+    // simple reveal
+    const obs = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target);} }); },{threshold:0.12});
+    document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
+
+    // Testimonials slider (basic)
+    const tWrap = document.querySelectorAll('#projects article');
+
+    // Contact form ajax
+    document.getElementById('contactForm').addEventListener('submit', async function(e){
+      e.preventDefault();
+      const f = e.target; const msg = document.getElementById('formMsg');
+      const data = new FormData(f);
+      try{
+        const res = await fetch(f.action, { method:'POST', body: data });
+        const text = await res.text();
+        if(text.trim() === 'OK'){
+          msg.classList.remove('hidden'); f.reset(); setTimeout(()=> msg.classList.add('hidden'),4000);
+        } else { alert('Message failed to send.'); }
+      }catch(err){ alert('Request failed.'); }
+    });
+
+    // set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
